@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://alidawood-portfolio-e07grwta6-ahmadtdw9-9914.vercel.app"),
+  metadataBase: new URL("https://alidawood-portfolio-git-main-ahmadtdw9-9914.vercel.app"),
   alternates: { canonical: "/" },
   title: "Ali Dawood | Junior Backend Developer",
   description:
