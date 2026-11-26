@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alidawood-portfolio-e07grwta6-ahmadtdw9-9914.vercel.app"),
+  alternates: { canonical: "/" },
   title: "Ali Dawood | Junior Backend Developer",
   description:
     "Ali Ghassan Abdallah Dawoud — Computer Engineering student and Junior Backend Developer focused on Node.js, Express.js, Python, REST APIs, and distributed systems.",

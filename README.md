@@ -1,27 +1,42 @@
 # Ali Dawood — Backend Developer Portfolio
 
-A personal portfolio built with **Next.js**, **TypeScript**, **Framer Motion**, and **Lucide React**.
+A responsive personal portfolio built with **Next.js 16**, **React**, **TypeScript**, **Framer Motion**, and **Lucide React**.
 
-The site presents my backend development profile, selected projects, technical skills, education, and contact details. It also provides a downloadable, ATS-friendly CV tailored for Junior Backend Developer opportunities.
+## Live website
 
-## Live site
+[Open the portfolio](https://alidawood-portfolio-e07grwta6-ahmadtdw9-9914.vercel.app)
 
-Deployment is being prepared. The public URL will be added here after the first successful deployment.
+## Featured projects
 
-## Featured work
+### MedOrbit — Graduation Project
+A collaborative smart healthcare platform for Nablus, Palestine. It brings together patient and doctor accounts, appointments, messaging, medical records, clinic discovery with Leaflet and PostGIS, and an AI virtual doctor for symptom triage, RAG-backed medical Q&A, drug checking, and OCR report summaries. The platform combines a Node.js/Express API, a Python/FastAPI AI service, PostgreSQL/PostGIS, Kafka workers, a web frontend, and a Flutter mobile app.
 
-- **MedOrbit** — Smart healthcare platform integrating a Node.js/Express backend, a FastAPI AI service, PostgreSQL/PostGIS, and Docker. ([Repository](https://github.com/AliDawood55/MedOrbit))
-- **HealthPal Platform API** — Healthcare REST API covering authentication, appointments, consultations, and supporting services. ([Repository](https://github.com/AliDawood55/healthpal-platform-api))
-- **Bazar System** — Distributed online bookstore using microservices, replication, caching, and load balancing. ([Repository](https://github.com/AliDawood55/bazar-system))
-- **USB Sentinel** — Offline-first USB malware scanning tool with a read-only-by-default approach. ([Repository](https://github.com/AliDawood55/USB-Sentinel))
+[Explore MedOrbit](https://github.com/AliDawood55/MedOrbit)
+
+### HealthPal Platform API
+A multi-role healthcare REST API connecting patients, clinicians, donors, NGOs, and volunteers. Its documented capabilities include appointments, remote consultations and chat, mental-health support, sponsorship and donation tracking, medication coordination, medical-equipment reservations, NGO missions, public-health guides, real-time alerts, and OpenFDA integration.
+
+**Stack:** Node.js, Express 5, MySQL, Socket.IO, Joi, Zod, Vitest.
+
+[Explore HealthPal Platform API](https://github.com/AliDawood55/healthpal-platform-api)
+
+### Bazar System
+A distributed online bookstore built from five Flask services: a frontend, two catalog replicas, and two order replicas. It demonstrates round-robin load balancing, in-memory caching, cache invalidation, replica synchronization, REST/JSON communication, and Docker deployment. The repository documents a 72.84% improvement in average response time for repeated item-info queries in its caching experiment.
+
+**Stack:** Python, Flask, REST APIs, Docker, CSV persistence.
+
+[Explore Bazar System](https://github.com/AliDawood55/bazar-system)
+
+### USB Sentinel
+An offline-first C17 USB malware-scanning engine that reads devices without modifying their contents by default. It uses four detectors (autorun inspection, suspicious filenames, Windows shortcut inspection, and SHA-256 signature matching) and produces JSON, CSV, and text reports. The repository documents a Windows CLI/native GUI release and Linux CLI/browser GUI release.
+
+[Explore USB Sentinel](https://github.com/AliDawood55/USB-Sentinel)
 
 ## Tech stack
 
-- Next.js 16 and React
-- TypeScript
-- Framer Motion
-- Lucide React
-- CSS
+- Next.js 16, React, TypeScript
+- Framer Motion and Lucide React
+- Responsive CSS with reduced-motion support
 
 ## Run locally
 
@@ -43,7 +58,7 @@ npm run build
 
 ## CV
 
-The latest CV is available at [public/Ali-Dawood-CV.pdf](public/Ali-Dawood-CV.pdf) and is served from the website at `/Ali-Dawood-CV.pdf`.
+The ATS-friendly CV is available at [public/Ali-Dawood-CV.pdf](public/Ali-Dawood-CV.pdf) and on the website at `/Ali-Dawood-CV.pdf`.
 
 ## Contact
 
