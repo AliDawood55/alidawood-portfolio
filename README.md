@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ali Dawood — Backend Developer Portfolio
 
-## Getting Started
+A personal portfolio built with **Next.js**, **TypeScript**, **Framer Motion**, and **Lucide React**.
 
-First, run the development server:
+The site presents my backend development profile, selected projects, technical skills, education, and contact details. It also provides a downloadable, ATS-friendly CV tailored for Junior Backend Developer opportunities.
+
+## Live site
+
+Deployment is being prepared. The public URL will be added here after the first successful deployment.
+
+## Featured work
+
+- **MedOrbit** — Smart healthcare platform integrating a Node.js/Express backend, a FastAPI AI service, PostgreSQL/PostGIS, and Docker. ([Repository](https://github.com/AliDawood55/MedOrbit))
+- **HealthPal Platform API** — Healthcare REST API covering authentication, appointments, consultations, and supporting services. ([Repository](https://github.com/AliDawood55/healthpal-platform-api))
+- **Bazar System** — Distributed online bookstore using microservices, replication, caching, and load balancing. ([Repository](https://github.com/AliDawood55/bazar-system))
+- **USB Sentinel** — Offline-first USB malware scanning tool with a read-only-by-default approach. ([Repository](https://github.com/AliDawood55/USB-Sentinel))
+
+## Tech stack
+
+- Next.js 16 and React
+- TypeScript
+- Framer Motion
+- Lucide React
+- CSS
+
+## Run locally
+
+Requirements: Node.js and npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## CV
 
-To learn more about Next.js, take a look at the following resources:
+The latest CV is available at [public/Ali-Dawood-CV.pdf](public/Ali-Dawood-CV.pdf) and is served from the website at `/Ali-Dawood-CV.pdf`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Email: alidawooda232@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ali-dawood-ce/
+- GitHub: https://github.com/AliDawood55
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by Ali Dawood.
