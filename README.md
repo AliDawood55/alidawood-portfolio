@@ -4,7 +4,7 @@ A responsive personal portfolio built with **Next.js 16**, **React**, **TypeScri
 
 ## Live website
 
-[Open the portfolio](https://alidawood-portfolio-git-main-ahmadtdw9-9914.vercel.app)
+[Open the portfolio](https://alidawood-portfolio.vercel.app)
 
 ## Featured projects
 
