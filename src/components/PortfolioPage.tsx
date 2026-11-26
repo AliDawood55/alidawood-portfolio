@@ -18,11 +18,10 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
   const Icon = project.icon;
   const reduceMotion = useReducedMotion();
   return (
-    <motion.article className={project.featured ? "project-card project-card-featured project-tone-1" : "project-card project-tone-" + project.number}
-      initial={reduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
-      transition={{ duration: 0.48, delay: index * 0.06, ease: "easeOut" }}>
+    <motion.article className={"project-card project-tone-" + Number(project.number) + (project.featured ? " project-card-featured" : "")}
+      initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.42, delay: index * 0.08, ease: "easeOut" }}>
       <div className="project-card-top"><span className="project-number">PROJECT / {project.number}</span><span className="project-icon" aria-hidden="true"><Icon size={19} /></span></div>
       <div className="project-copy">
         <p className="project-eyebrow">{project.eyebrow}</p><h3>{project.title}</h3><p className="project-kind">{project.kind}</p>
