@@ -4,13 +4,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://alidawood-portfolio.vercel.app"),
   alternates: { canonical: "/" },
-  title: "Ali Dawood | Junior Backend Developer",
+  title: "Ali Dawood | Junior Software Developer",
   description:
-    "Ali Ghassan Abdallah Dawoud — Computer Engineering student and Junior Backend Developer focused on Node.js, Express.js, Python, REST APIs, and distributed systems.",
+    "Ali Ghassan Abdallah Dawoud — Computer Engineering graduate and Junior Software Developer focused on Node.js, Express.js, Python, REST APIs, and distributed systems.",
   applicationName: "Ali Dawood Portfolio",
   keywords: [
     "Ali Dawood",
-    "Junior Backend Developer",
+    "Junior Software Developer",
     "Backend Developer",
     "Node.js",
     "Express.js",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Ali Ghassan Abdallah Dawoud" }],
   creator: "Ali Ghassan Abdallah Dawoud",
   openGraph: {
-    title: "Ali Dawood | Junior Backend Developer",
+    title: "Ali Dawood | Junior Software Developer",
     description:
       "Backend development, REST APIs, distributed systems, and selected software projects.",
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Ali Dawood | Junior Backend Developer",
+    title: "Ali Dawood | Junior Software Developer",
     description:
       "Backend development, REST APIs, distributed systems, and selected software projects.",
   },
