@@ -1,4 +1,4 @@
-# Ali Dawood — Backend Developer Portfolio
+# Ali Dawood — Software Developer Portfolio
 
 A responsive personal portfolio built with **Next.js 16**, **React**, **TypeScript**, **Framer Motion**, and **Lucide React**.
 
@@ -55,10 +55,6 @@ Open http://localhost:3000.
 npm run lint
 npm run build
 ```
-
-## CV
-
-The ATS-friendly CV is available at [public/Ali-Dawood-CV.pdf](public/Ali-Dawood-CV.pdf) and on the website at `/Ali-Dawood-CV.pdf`.
 
 ## Contact
 

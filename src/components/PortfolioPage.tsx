@@ -8,10 +8,11 @@ import { projects } from "./projects";
 const nav = [["About", "#about"], ["Projects", "#projects"], ["Skills", "#skills"], ["Education", "#education"], ["Contact", "#contact"]];
 const skills = [
   { title: "Backend development", items: ["Node.js", "Express.js", "Python", "Flask", "FastAPI", "RESTful APIs"] },
-  { title: "Databases", items: ["PostgreSQL", "PostGIS", "MySQL", "SQL", "NoSQL concepts"] },
-  { title: "Distributed systems", items: ["Microservices", "Replication", "Caching", "Cache consistency", "Load balancing", "Kafka"] },
+  { title: "Databases", items: ["PostgreSQL", "PostGIS", "MySQL", "SQL"] },
+  { title: "Distributed systems", items: ["Microservices", "Replication", "Caching", "Cache consistency", "Load balancing"] },
   { title: "Languages & tools", items: ["JavaScript", "Python", "Java", "C", "C++", "Git", "GitHub", "Docker", "Linux"] },
-  { title: "Security fundamentals", items: ["SQL Injection / XSS basics", "OSINT", "Digital forensics", "Nmap", "Burp Suite", "Wireshark", "Kali Linux"] },
+  { title: "Software engineering", items: ["OOP", "Data structures", "Algorithms", "SOLID", "Design patterns", "JUnit", "Unit testing", "Clean code"] },
+  { title: "Development practices (familiar)", items: ["Agile", "Git branching", "Code review", "Frontend fundamentals"] },
 ];
 
 function ProjectCard({ project, index }: { project: (typeof projects)[number]; index: number }) {
@@ -55,22 +56,22 @@ export default function PortfolioPage() {
       <motion.div className="scroll-progress" style={{ scaleX: progress }} aria-hidden="true" />
       <div className="site-shell">
         <header className="navbar">
-          <a className="brand" href="#home" aria-label="Ali Dawood home"><span className="brand-mark">A<span>D</span></span><span>ALI DAWOOD<small>BACKEND DEVELOPER</small></span></a>
+          <a className="brand" href="#home" aria-label="Ali Dawood home"><span className="brand-mark">A<span>D</span></span><span>ALI DAWOOD<small>SOFTWARE DEVELOPER</small></span></a>
           <button className="mobile-menu" type="button" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="primary-navigation">{menuOpen ? <X size={21} /> : <Menu size={21} />}</button>
           <nav id="primary-navigation" className={menuOpen ? "nav-links open" : "nav-links"} aria-label="Main navigation">
             {nav.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
-            <a className="nav-cta" href="/Ali-Dawood-CV.pdf" target="_blank" rel="noopener noreferrer">View CV <ArrowUpRight size={14} /></a>
+            <a className="nav-cta" href="#contact" onClick={() => setMenuOpen(false)}>Contact me <ArrowUpRight size={14} /></a>
           </nav>
         </header>
         <main>
           <section className="hero" id="home" aria-labelledby="hero-title">
             <div className="hero-grid" aria-hidden="true" /><div className="hero-glow glow-one" aria-hidden="true" /><div className="hero-glow glow-two" aria-hidden="true" />
             <motion.div className="hero-content" initial={reduceMotion ? false : { opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.75, ease: "easeOut" }}>
-              <div className="availability"><span /> OPEN TO JUNIOR BACKEND OPPORTUNITIES</div>
+              <div className="availability"><span /> AVAILABLE FOR FULL-TIME OPPORTUNITIES</div>
               <p className="hero-kicker">COMPUTER ENGINEERING · SOFTWARE DEVELOPMENT</p>
-              <h1 id="hero-title">Building reliable<br /><span className="gradient-text">backend systems.</span></h1>
-              <p className="hero-description">I&apos;m Ali, a Computer Engineering student focused on backend development, REST APIs, and distributed systems. I enjoy turning complex requirements into practical, maintainable software.</p>
-              <div className="hero-actions"><a className="button button-primary" href="#projects">Explore my work <ArrowDownRight size={16} /></a><a className="button button-ghost" href="/Ali-Dawood-CV.pdf" download>Download CV <ArrowDown size={15} /></a></div>
+              <h1 id="hero-title">Hi, I&apos;m Ali Dawood.<br /><span className="gradient-text">Junior Software Developer.</span></h1>
+              <p className="hero-description">I&apos;m Ali, a Computer Engineering graduate focused on backend development, REST APIs, and distributed systems. I enjoy turning complex requirements into practical, maintainable software.</p>
+              <div className="hero-actions"><a className="button button-primary" href="#projects">Explore my work <ArrowDownRight size={16} /></a><a className="button button-ghost" href="#contact">Contact me <ArrowUpRight size={15} /></a></div>
               <div className="hero-meta"><span><MapPin size={13} /> Nablus, Palestine</span><i aria-hidden="true" /><span><Code2 size={13} /> Node.js · Python · APIs</span></div>
             </motion.div>
             <div className="hero-orbit" aria-hidden="true">
@@ -85,13 +86,13 @@ export default function PortfolioPage() {
           <section className="section" id="about" aria-labelledby="about-title">
             <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 01 — ABOUT ME</div><h2 id="about-title">Thoughtful engineering.<br /><span className="gradient-text">Practical solutions.</span></h2><p>A little about how I approach software development.</p></div>
             <div className="about-grid">
-              <div className="about-copy"><p className="lead-copy">I&apos;m a Computer Engineering student at An-Najah National University with a strong focus on backend development.</p><p>Through academic and collaborative projects, I&apos;ve worked with RESTful APIs, service-based applications, relational databases, and distributed-system concepts. I value clear architecture, reliable behavior, and code that is understandable and maintainable.</p><p>I&apos;m currently looking for an opportunity to grow as a Junior Backend Developer, contribute to a development team, and keep learning through real-world engineering challenges.</p><a className="text-link" href="https://github.com/AliDawood55" target="_blank" rel="noopener noreferrer">Explore GitHub <ArrowUpRight size={14} /></a></div>
+              <div className="about-copy"><p className="lead-copy">I&apos;m a Computer Engineering graduate at An-Najah National University with a strong focus on backend development.</p><p>Through academic and collaborative projects, I&apos;ve worked with RESTful APIs, service-based applications, relational databases, and distributed-system concepts. I value clear architecture, reliable behavior, and code that is understandable and maintainable.</p><p>I&apos;m currently looking for an opportunity to grow as a Junior Software Developer, contribute to a development team, and keep learning through real-world engineering challenges.</p><a className="text-link" href="https://github.com/AliDawood55" target="_blank" rel="noopener noreferrer">Explore GitHub <ArrowUpRight size={14} /></a></div>
               <div className="principles">{[["01", "API-first thinking", "Designing clear interfaces and predictable service behavior."], ["02", "Reliable foundations", "Paying attention to data, validation, and maintainable structure."], ["03", "Continuous learning", "Improving through collaboration, experimentation, and feedback."]].map(([number, title, description]) => <div className="principle" key={number}><span>{number}</span><div><h3>{title}</h3><p>{description}</p></div><ArrowUpRight size={15} aria-hidden="true" /></div>)}</div>
             </div>
           </section>
 
           <section className="section projects-section" id="projects" aria-labelledby="projects-title">
-            <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 02 — SELECTED WORK</div><h2 id="projects-title">Projects built to<br /><span className="gradient-text">solve real problems.</span></h2><p>Four projects, with the problem, implementation, and technologies behind each one.</p></div>
+            <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 02 — SELECTED WORK</div><h2 id="projects-title">Projects built to<br /><span className="gradient-text">solve real problems.</span></h2><p>Selected projects, with the problem, implementation, and technologies behind each one.</p></div>
             <div className="projects-grid">{projects.map((project, index) => <ProjectCard key={project.number} project={project} index={index} />)}</div>
             <div className="projects-foot"><span>MORE CODE · MORE LEARNING</span><a href="https://github.com/AliDawood55" target="_blank" rel="noopener noreferrer">View GitHub profile <ExternalLink size={13} /></a></div>
           </section>
@@ -101,11 +102,11 @@ export default function PortfolioPage() {
           </section>
           <section className="section education-section" id="education" aria-labelledby="education-title">
             <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 04 — EDUCATION</div><h2 id="education-title">Learning the foundations<br /><span className="gradient-text">of engineering.</span></h2></div>
-            <div className="education-card"><div className="education-icon"><GraduationCap size={25} /></div><div><h3>An-Najah National University</h3><p>Nablus, Palestine</p><p className="education-degree">B.Sc. in Computer Engineering</p><p>Expected graduation: January 2027</p><p className="education-note">All academic coursework completed; practical training is the remaining degree requirement.</p></div></div>
+            <div className="education-card"><div className="education-icon"><GraduationCap size={25} /></div><div><h3>An-Najah National University</h3><p>Nablus, Palestine</p><p className="education-degree">B.Sc. in Computer Engineering</p><p>Graduated</p><p className="education-note">Completed practical backend development training using Node.js, SQL, and Docker.</p></div></div>
             <div className="language-line"><span>LANGUAGES</span><p>Arabic — Native <i aria-hidden="true" /> English — Intermediate</p></div>
           </section>
           <section className="contact-section" id="contact" aria-labelledby="contact-title"><div className="contact-glow" aria-hidden="true" /><div className="contact-inner">
-            <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 05 — GET IN TOUCH</div><h2 id="contact-title">Let&apos;s build something<br /><span className="gradient-text">meaningful.</span></h2><p>I&apos;m open to junior backend opportunities, internships, and collaborative projects. Feel free to reach out.</p></div>
+            <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> 05 — GET IN TOUCH</div><h2 id="contact-title">Let&apos;s build something<br /><span className="gradient-text">meaningful.</span></h2><p>I&apos;m available for full-time junior software development opportunities. Feel free to reach out.</p></div>
             <a className="contact-button" href="mailto:alidawooda232@gmail.com">Start a conversation <ArrowUpRight size={16} /></a>
             <div className="contact-socials"><a href="mailto:alidawooda232@gmail.com"><Mail size={15} /> Email</a><a href="https://github.com/AliDawood55" target="_blank" rel="noopener noreferrer"><CodeXml size={15} /> GitHub</a><a href="https://www.linkedin.com/in/ali-dawood-ce/" target="_blank" rel="noopener noreferrer"><Link2 size={15} /> LinkedIn</a></div>
             <p className="contact-location"><MapPin size={13} /> Based in Nablus, Palestine</p>
