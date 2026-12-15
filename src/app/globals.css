@@ -195,3 +195,8 @@ a:focus-visible, button:focus-visible {
 .project-tone-2 { --accent: #76bff0; }
 .project-tone-3 { --accent: #b69af3; }
 .project-tone-4 { --accent: #f19bb9; }
+
+/* V2 readability and accessibility */
+:root{--muted:#b0bdb5;--text:#edf4ef}
+body{font-size:16px;line-height:1.65}
+.hero{min-height:560px}.hero h1{font-size:clamp(38px,5vw,66px);letter-spacing:-.045em}.hero-content{max-width:760px}.hero-description,.about-copy p,.section-heading>p,.project-description,.project-highlights ul,.education-card p,.skills-intro p{font-size:16px;line-height:1.75;color:#b9c6be}.about-copy .lead-copy{font-size:20px}.nav-links,.button,.contact-button,.contact-socials a{font-size:14px}.skill-chip,.tag-list span,.project-architecture p,.project-note,.principle p{font-size:13px;color:#b9c6be}.project-highlights h4,.project-kind,.skill-group h3{font-size:15px}.section{padding:88px 0}.hero-orbit{opacity:.25}.project-card{border-color:#35483c}.mobile-menu{min-width:44px;min-height:44px}@media(max-width:700px){.hero{min-height:520px}.hero h1{font-size:clamp(36px,9vw,52px)}.section{padding:64px 0}.hero-orbit{display:none}.hero-content{padding:64px 0 90px}.nav-links{font-size:16px}}
